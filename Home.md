@@ -5,13 +5,13 @@
 * Met with James and Omar to discuss details of project
 * Decided to do weekly sprints. Planned out first sprint: focus on setting up the database in our hosting environment and analyzing resources.
 
-Sprint 1- User Stories:
+* Sprint 1- User Stories:
 •	Secure hosting platform 
 •	Install Mongo 
 •	Install Rethink 
 •	Input 10 resumes 
 •	Analyze resource need 
-Definition of Done: 
+* Definition of Done: 
 •	Database is installed
 •	Data is in database
 •	Show database works
