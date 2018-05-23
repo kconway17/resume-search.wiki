@@ -27,7 +27,7 @@
 
 ### 5/22:
 * Inputted 3 resumes into RethinkDB and MongoDB
-* Figured out how to do basic searches through the data:
+* Figured out how to do basic searches through the data on RethinkDB:
    Search row of table: r.table("tableName").getAll("content", {index: "categoryName"})
 * Researched Rethink vs. Mongo vs. Postgres
 
