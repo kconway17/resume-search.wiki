@@ -1,3 +1,57 @@
 # Resume-Search Progress
-## 5/23
-* 
+## Sprint 1: 5/21-5/25
+
+### 5/21: 
+* Met with James and Omar to discuss details of project
+* Decided to do weekly sprints. Planned out first sprint: focus on setting up the database in our hosting environment and analyzing resources.
+
+Sprint 1- User Stories:
+•	Secure hosting platform 
+•	Install Mongo 
+•	Install Rethink 
+•	Input 10 resumes 
+•	Analyze resource need 
+Definition of Done: 
+•	Database is installed
+•	Data is in database
+•	Show database works
+•	Data query is OK
+•	Hosting platform secured
+•	10 resumes inputted and validated 
+•	Resources analyzed
+
+* Installed RethinkDB on desktop
+* Learned queries to use in RethinkDB:
+   Create table: r.tableCreate("tableName")
+   Display table: r.db("dbName").table("tableName")
+
+### 5/22:
+* Inputted 3 resumes into RethinkDB
+* Figured out how to do basic searches through the data:
+   Search row of table: r.table("tableName").getAll("content", {index: "categoryName"})
+* Researched Rethink vs. Mongo vs. Postgres
+
+### 5/23: 
+* Learned more about the data explorer in RethinkDB to input and pull data
+* Found query to pull certain keywords from resumes in rethinkDB:
+r.table("Resumes").filter(  function (resume) {
+    return resume("Work Role").upcase().match("SYSTEM ENGINEER");
+})
+* Found query to pull more than one keyword at once (using the ".and()" command):
+r.table("resumes").filter(  function (resume) {
+    return resume("Experience").upcase().match("25 YEARS")
+    .and (resume("Work Role").upcase().match("SYSTEM ENGINEER"));
+* Found out how to display only the name instead of all resume data (using the ".pluck()" command):
+r.table("resumes").filter(  function (resume) {
+    return resume("Experience").upcase().match("25 YEARS")
+    .and (resume("Work Role").upcase().match("SYSTEM ENGINEER"));
+}).pluck("Name")
+* Found out how to update existing data in database (using the ".update()" command):
+r.table("resumes").update({link: 'http://www.google.com'})
+* Added "link" to the .pluck() command to display both name and link when searched:
+r.table("resumes").filter(  function (resume) {
+    return resume("Experience").upcase().match("25 YEARS")
+    .and (resume("Work Role").upcase().match("SYSTEM ENGINEER"));
+}).pluck("Name", "link")
+
+
