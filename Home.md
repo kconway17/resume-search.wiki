@@ -24,6 +24,11 @@
 * Learned queries to use in RethinkDB:
    Create table: r.tableCreate("tableName")
    Display table: r.db("dbName").table("tableName")
+* Learned some MongoDB commands:
+   Insert document: db.collection.insert()
+   Import json file: mongo import --db dbName --collection collectionName --file fileName.json
+   Get name of db: db.getName()
+   Create collection: db.createCollection("collectionName")
 
 ### 5/22:
 * Inputted 3 resumes into RethinkDB and MongoDB
