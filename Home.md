@@ -53,5 +53,9 @@ r.table("resumes").filter(  function (resume) {
     return resume("Experience").upcase().match("25 YEARS")
     .and (resume("Work Role").upcase().match("SYSTEM ENGINEER"));
 }).pluck("Name", "link")
-
+Questions:
+1. Do we want to return the whole resume or just a name/link?
+2. How can I make the displayed link clickable?
+3. How will the remaining resumes be inputted?
+ 
 
