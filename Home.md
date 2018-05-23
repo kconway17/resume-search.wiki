@@ -26,7 +26,7 @@
    Display table: r.db("dbName").table("tableName")
 
 ### 5/22:
-* Inputted 3 resumes into RethinkDB
+* Inputted 3 resumes into RethinkDB and MongoDB
 * Figured out how to do basic searches through the data:
    Search row of table: r.table("tableName").getAll("content", {index: "categoryName"})
 * Researched Rethink vs. Mongo vs. Postgres
