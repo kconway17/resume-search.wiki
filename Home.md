@@ -64,7 +64,7 @@ Questions:
 3. How will the remaining resumes be inputted?
 
 ### 5/24
-* Download node
+* Downloaded node.js
 * Get node to display and follow link 
 * Download angular?
  
