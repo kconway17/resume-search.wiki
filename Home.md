@@ -66,6 +66,7 @@ Questions:
 ### 5/24
 * Downloaded node.js
 * Read about node.js and followed some tutorials
+* Create a node js file that, when called, will retrieve all the resume records from the database, and return them to a caller on a web page.
 * Get node to display and follow link 
 * Download angular?
  
