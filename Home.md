@@ -1,3 +1,4 @@
+![](C:\Users\kconway\AppData\Local\Temp\image.png)
 # Resume Searcher Project Progress
 ## Sprint 1: 5/21-5/25
 
