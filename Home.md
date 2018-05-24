@@ -62,5 +62,10 @@ Questions:
 1. Do we want to return the whole resume or just a name/link?
 2. How can I make the displayed link clickable?
 3. How will the remaining resumes be inputted?
+
+### 5/24
+* Download node
+* Get node to display and follow link 
+* Download angular?
  
 
