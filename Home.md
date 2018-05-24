@@ -65,6 +65,7 @@ Questions:
 
 ### 5/24
 * Downloaded node.js
+* Read about node.js and followed some tutorials
 * Get node to display and follow link 
 * Download angular?
  
