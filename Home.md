@@ -71,5 +71,14 @@ Questions:
 Still need to:
 * Get node to display and follow link 
 * Download angular?
+
+### 5/25
+* Met with Omar to draw out a visual of project
+* Tried to figure out user interface to enter resume data into database: form or wizard? (probably form)
+* Met with Julie to talk about if we could use SharePoint where the resumes are already stored- decided to look into this
+* Researched more how to query from database regardless of caps/no caps
+
+
+
  
 
