@@ -82,6 +82,7 @@ Still need to:
 ### 5/29
 * Discussed Sprint 2: to design a template of the data input interface
 * Definition of done: template is designed and looks just like resume template, fields are correct and cover all information needed
+* Worked on template: Set up most of HTML code and some of the external CSS
 
 
 
