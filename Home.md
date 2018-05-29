@@ -78,6 +78,8 @@ Still need to:
 * Met with Julie to talk about if we could use SharePoint where the resumes are already stored- decided to look into this
 * Researched more how to query from database regardless of caps/no caps
 
+## Sprint 2: 5/29-6/1
+
 
 
  
