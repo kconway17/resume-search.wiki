@@ -79,6 +79,9 @@ Still need to:
 * Researched more how to query from database regardless of caps/no caps
 
 ## Sprint 2: 5/29-6/1
+### 5/29
+* Discussed Sprint 2: to design a template of the data input interface
+* Definition of done: template is designed and looks just like resume template, fields are correct and cover all information needed
 
 
 
