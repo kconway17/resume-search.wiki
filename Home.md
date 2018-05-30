@@ -84,6 +84,10 @@ Still need to:
 * Definition of done: template is designed and looks just like resume template, fields are correct and cover all information needed
 * Worked on template: Set up most of HTML code and some of the external CSS
 
+### 5/30
+* Continued working on html and css for data input interface
+* Researched how to make "add another" button work
+
 
 
  
