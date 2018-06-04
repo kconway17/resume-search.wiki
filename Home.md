@@ -88,6 +88,15 @@ Still need to:
 * Continued working on html and css for data input interface
 * Researched how to make "add another" button work
 
+## Sprint 3: 6/4-6/8
+### 6/4
+* Sprint 3: Set up RethinkDB, Node.js, and Express.js to all be connected
+* Installed Express.js on desktop
+* Did a Hello World example with Express.js and Node.js
+* Learned about Express web framework
+* Ran through a weather-app example: https://codeburst.io/build-a-weather-website-in-30-minutes-with-node-js-express-openweather-a317f904897b
+
+
 
 
  
