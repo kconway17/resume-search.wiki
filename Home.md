@@ -97,7 +97,18 @@ Still need to:
 
 ### 6/5
 * Finished weather-app example using Express.js and Node.js
-* 
+* Met with Omar to discuss next sprint: Sprint 3- Connecting RethinkDB, Node.js, and Express.js:
+   1. Figure out how to capture data from form and send to the server (Node.js)
+   2. Figure out how to get data from the server (Node.js) to the database (RethinkDB)
+* Definition of done: have code written that captures data from form and sends to server, have code written that captures data from server and inserts it into database
+
+### 6/6
+* Talked on the phone with Omar's friend in the Air Force who is working on a similar project- discussed how I can use Node.js, React, and Redux, also looked at the github account and code for that project: https://github.com/demonintherough/talent-id
+* Researched React and Redux 
+* Decided to use 3REE Stack: http://blog.workshape.io/the-3ree-stack-react-redux-rethinkdb-express-js/
+* Worked through tutorial of RethinkDB and Node.js: https://www.sitepoint.com/how-to-use-rethinkdb-with-node-js-applications/
+
+
 
 
 
