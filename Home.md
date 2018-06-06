@@ -106,7 +106,7 @@ Still need to:
 * Talked on the phone with Omar's friend in the Air Force who is working on a similar project- discussed how I can use Node.js, React, and Redux, also looked at the github account and code for that project: https://github.com/demonintherough/talent-id
 * Researched React and Redux 
 * Decided to use 3REE Stack: http://blog.workshape.io/the-3ree-stack-react-redux-rethinkdb-express-js/
-* Worked through tutorial of RethinkDB and Node.js: https://www.sitepoint.com/how-to-use-rethinkdb-with-node-js-applications/
+* Worked through tutorials of RethinkDB and Node.js: https://www.sitepoint.com/how-to-use-rethinkdb-with-node-js-applications/, https://codeforgeek.com/2016/03/building-real-time-polling-app-rethinkdb-nodejs/
 
 
 
