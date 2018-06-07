@@ -108,6 +108,11 @@ Still need to:
 * Decided to use 3REE Stack: http://blog.workshape.io/the-3ree-stack-react-redux-rethinkdb-express-js/
 * Worked through tutorials of RethinkDB and Node.js: https://www.sitepoint.com/how-to-use-rethinkdb-with-node-js-applications/, https://codeforgeek.com/2016/03/building-real-time-polling-app-rethinkdb-nodejs/
 
+### 6/7
+* Installed React and Redux
+* Worked on tutorial using React and Redux: https://redux.js.org/basics/usage-with-react
+
+
 
 
 
