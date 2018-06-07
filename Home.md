@@ -111,6 +111,7 @@ Still need to:
 ### 6/7
 * Installed React and Redux
 * Worked on tutorial using React and Redux: https://redux.js.org/basics/usage-with-react
+* Looked at https://github.com/demonintherough/talent-id and got it running on my desktop
 
 
 
