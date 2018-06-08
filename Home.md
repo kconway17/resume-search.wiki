@@ -111,7 +111,7 @@ Still need to:
 ### 6/7
 * Installed React and Redux
 * Worked on tutorial using React and Redux: https://redux.js.org/basics/usage-with-react
-* Looked at https://github.com/demonintherough/talent-id and got it running on my desktop
+* Looked at https://github.com/demonintherough/talent-id to try to understand it
 
 ### 6/8
 * Completed a tutorial that combines Node and RethinkDB
