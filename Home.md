@@ -113,6 +113,13 @@ Still need to:
 * Worked on tutorial using React and Redux: https://redux.js.org/basics/usage-with-react
 * Looked at https://github.com/demonintherough/talent-id and got it running on my desktop
 
+### 6/8
+* Completed a tutorial that combines Node and RethinkDB
+* Used node and express to put my HTML form on the local host
+* Installed NetBeans
+* Began writing code to take the form information from the server and insert it into the database
+
+
 
 
 
