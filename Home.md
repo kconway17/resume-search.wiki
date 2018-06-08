@@ -117,6 +117,7 @@ Still need to:
 * Completed a tutorial that combines Node and RethinkDB
 * Used node and express to put my HTML form on the local host
 * Installed NetBeans
+* Set up my project in NetBeans
 * Began writing code to take the form information from the server and insert it into the database
 
 
