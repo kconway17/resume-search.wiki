@@ -118,12 +118,14 @@ Still need to:
 * Used node and express to put my HTML form on the local host
 * Installed NetBeans
 * Set up my project in NetBeans
-* Began writing code to take the form information from the server and insert it into the database
 
 ### 6/11
 * This week: continuing sprint 3 (connecting Node and RethinkDB)
+* Began writing code to take the form information from the server and insert it into the database
 
-
+### 6/12
+* Figured out how to put project files on GitHub
+* 
 
 
 
