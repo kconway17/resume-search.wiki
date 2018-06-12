@@ -125,7 +125,7 @@ Still need to:
 
 ### 6/12
 * Figured out how to put project files on GitHub
-* 
+* Worked on getting my project running in localhost3000
 
 
 
