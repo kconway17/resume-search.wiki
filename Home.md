@@ -124,8 +124,15 @@ Still need to:
 * Began writing code to take the form information from the server and insert it into the database
 
 ### 6/12
-* Figured out how to put project files on GitHub
+* Figured out how to put project files on GitHub 
+* Figured out how to push edited files to GitHub
 * Worked on getting my project in NetBeans running in localhost3000
+* Downloaded https://github.com/demonintherough/talent-id project to my desktop and got it running in my browser
+
+### 6/13
+* Fixed errors in form.html
+* Made external style sheet for form.html
+
 
 
 
