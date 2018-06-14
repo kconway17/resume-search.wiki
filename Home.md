@@ -132,6 +132,11 @@ Still need to:
 ### 6/13
 * Fixed errors in form.html
 * Made external style sheet for form.html
+* Thought of questions to ask Omar's friend in air force
+
+### 6/14
+* Met with Omar's friend in air force: asked questions about node/express/react/redux, went through his code and he explained it to me, discussed what I can do next on my project
+
 
 
 
