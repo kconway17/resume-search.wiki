@@ -136,6 +136,7 @@ Still need to:
 
 ### 6/14
 * Met with Omar's friend in air force: asked questions about node/express/react/redux, went through his code and he explained it to me, discussed what I can do next on my project
+* Looked at tutorials and used them to help me with my current code
 
 
 
