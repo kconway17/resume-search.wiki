@@ -138,6 +138,11 @@ Still need to:
 * Met with Omar's friend in air force: asked questions about node/express/react/redux, went through his code and he explained it to me, discussed what I can do next on my project
 * Looked at tutorials and used them to help me with my current code
 
+### 6/15
+* Organized folder structure of project
+* Wrote code in app.js to fit my project
+
+
 
 
 
