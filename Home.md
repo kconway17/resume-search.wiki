@@ -142,6 +142,11 @@ Still need to:
 * Organized folder structure of project
 * Wrote code in app.js to fit my project
 
+### 6/18
+* Fixed project and folder structure so that it would run and display HTML form in browser (using Express)
+* Began writing the code for submit button: when it is clicked, data is inputted into the database
+        *Still need to: get submit button working, get clear button working, get all resumes inputted into database, make front end of project where resumes can be searched*
+
 
 
 
