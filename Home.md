@@ -147,6 +147,28 @@ Still need to:
 * Began writing the code for submit button: when it is clicked, data is inputted into the database
         *Still need to: get submit button working, get clear button working, get all resumes inputted into database, make front end of project where resumes can be searched*
 
+### 6/19
+* Worked on javascript code to get submit button working
+
+### 6/20
+* Worked on javascript code to get submit button working 
+
+### 6/21
+* Worked on javascript code to get submit button working
+
+### 6/22
+* Finished writing code that got data from input page to submit into rethink
+
+### 6/26
+* Met with Omar and new intern; gave him an overview of my project and he gave me an overview of his
+* Began working on HTML/CSS for search resumes page and linked it to my input resume page
+
+### 6/27
+* Installed Rethinkdb, Node.js, Express.js, React, and Redux into linux box
+* Put app files in linux box
+* Ran Rethinkdb through linux
+* Ran app through linux
+
 
 
 
