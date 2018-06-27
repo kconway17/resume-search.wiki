@@ -168,7 +168,7 @@ Still need to:
 * Put app files in linux box
 * Ran Rethinkdb through linux
 * Ran app through linux
-
+* Worked on improving design on input resume page
 
 
 
