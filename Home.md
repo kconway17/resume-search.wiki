@@ -170,6 +170,9 @@ Still need to:
 * Ran app through linux
 * Worked on improving design on input resume page
 
+### 6/28
+* Started figuring out how to write code to query through database of resumes
+
 
 
 
