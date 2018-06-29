@@ -173,7 +173,16 @@ Still need to:
 ### 6/28
 * Started figuring out how to write code to query through database of resumes
 
+### 6/30
+* Met with Omar and drew out plan for search page:
+   --> Decided on a page that lists all employees, and filters when a search is made
+   --> Searches: role, highest clearance level, skills/keywords (combine skills and keywords?)
+   --> Once search is made and results are displayed, the employees' names link to their resume somehow
+   --> Later: figure out how to link to resume and then print/email/convert to PDF
+* Sprint 3: Definition of done- search goes through to database, queries, and displays results 
 
+
+ 
 
 
 
