@@ -82,9 +82,9 @@ Still need to:
 * Met with Julie to talk about if we could use SharePoint where the resumes are already stored- decided to look into this
 * Figured out how to query from database regardless of caps/no caps
 
-## Sprint 2: 5/29-6/1
+## Sprint 2: design a template of the data input interface, 5/29-6/1
 ### 5/29
-* Discussed Sprint 2: to design a template of the data input interface
+* Discussed Sprint 2: to design a template of the data input interface so that the resumes do not need to all be manually typed in 
 * Definition of done: template is designed and looks just like resume template, fields are correct and cover all information needed
 * Worked on template: Set up most of HTML code and some of the external CSS
 
