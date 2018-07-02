@@ -73,26 +73,6 @@
 * Finished writing code that got data from input page to submit into rethink: fixed the problem from yesterday, all of the information goes into the correct fields
 * Still need to: figure out how to create a field in database for "add another" sections of resume input form 
 
-### 6/26
-* Met with Omar and new intern; gave him an overview of my project and he gave me an overview of his
-* Began working on HTML/CSS for search resumes page and linked it to my input resume page
-
-### 6/27
-* Installed Rethinkdb, Node.js, Express.js, React, and Redux into linux box
-* Put app files in linux box
-* Ran Rethinkdb through linux
-* Ran app through linux
-
-### 6/28
-* Worked on improving design on input resume page
-* Started figuring out how to write code to query through database of resumes
-
-### 6/30
-* Met with Omar and drew out plan for search page:
-   --> Decided on a page that lists all employees, and filters when a search is made
-   --> Searches: role, highest clearance level, skills/keywords (combine skills and keywords?)
-   --> Once search is made and results are displayed, the employees' names link to their resume somehow
-   --> Later: figure out how to link to resume and then print/email/convert to PDF
 * SO: Sprint 3 is complete because:
 1. When the app is run, it captures data from the form and sends it to the server (this can be seen in the command prompt)
 2. When the app is run, the data from the server is stored in the database resumes in the table resume (this can be seen in Rethink's data explorer by using the command r.db("resumes").table("resume") )
