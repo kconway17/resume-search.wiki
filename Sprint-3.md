@@ -1,4 +1,4 @@
-## Sprint 3: connecting RethinkDB with Node.js/Express.js
+## Sprint 3: connecting RethinkDB with Node.js/Express.js, 6/4-6/30
 ### 6/4
 * Did a Hello World example with Express.js and Node.js
 * Learned about Express web framework
