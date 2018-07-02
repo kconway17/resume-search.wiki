@@ -1,4 +1,3 @@
-# Team Builder App Project Progress
 ## Sprint 1: set up database and analyze resources, 5/21-5/25
 
 ### 5/21: 
