@@ -92,7 +92,7 @@ Still need to:
 * Continued working on html and css for data input interface
 * Figured out to make "add another" button work: when clicked, another field is added so user can insert more data
 
-## Sprint 3: 6/4-6/8
+## Sprint 3: connecting RethinkDB with Node.js/Express.js
 ### 6/4
 * Did a Hello World example with Express.js and Node.js
 * Learned about Express web framework
@@ -100,9 +100,7 @@ Still need to:
 
 ### 6/5
 * Finished weather-app example using Express.js and Node.js (there were a lot of bugs but we got it running)
-* Met with Omar to discuss next sprint: 
-
-## Sprint 3- Connecting RethinkDB, Node.js, and Express.js:
+* Met with Omar to discuss the details of current sprint: 
    1. Figure out how to capture data from form and send to the server (Node.js)
    2. Figure out how to get data from the server (Node.js) to the database (RethinkDB)
 * Definition of done: have code written that captures data from form and sends to server, have code written that captures data from server and inserts it into database
@@ -189,7 +187,13 @@ Still need to:
    --> Searches: role, highest clearance level, skills/keywords (combine skills and keywords?)
    --> Once search is made and results are displayed, the employees' names link to their resume somehow
    --> Later: figure out how to link to resume and then print/email/convert to PDF
-## Sprint 4: Definition of done- search goes through to database, queries, and displays results 
+
+## Sprint 4: create page to search and get it to connect to database and query search criteria
+* Definition of done: search goes through to database, queries, and displays results on the webpage 
+* In order to complete this, I need to:
+    1. Add to searchPage.html to post
+    2. Add a block in app.js to map app.post("/search_resume" ....)
+    3. Write a function in resume_db.js library to perform a query on rethink
 
 ### 7/2
 * Researched how to display the searched information on the page: https://stackoverflow.com/questions/9922101/get-json-data-from-external-url-and-display-it-in-a-div-as-plain-text, https://www.quora.com/How-do-I-display-API-results-in-a-webpage
