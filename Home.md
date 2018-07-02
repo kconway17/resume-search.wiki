@@ -116,6 +116,7 @@ Still need to:
 * Installed React and Redux
 * Worked on tutorial using React and Redux: https://redux.js.org/basics/usage-with-react
 * Looked at https://github.com/demonintherough/talent-id to try to understand it
+* Made GitLab account so that Omar and I can keep track of what we have done, are working on, and still need to do: https://gitlab.com/TeamBuilderApp/ResumeProject/boards?=
 
 ### 6/8
 * Completed tutorial that combines Node and RethinkDB: https://codeforgeek.com/2016/03/building-real-time-polling-app-rethinkdb-nodejs/, https://www.sitepoint.com/how-to-use-rethinkdb-with-node-js-applications/
