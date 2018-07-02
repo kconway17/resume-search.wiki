@@ -1,5 +1,5 @@
 # Team Builder App Project Progress
-## Sprint 1: 5/21-5/25
+## Sprint 1: set up database and analyze resources, 5/21-5/25
 
 ### 5/21: 
 * Met with James and Omar to discuss details of project
