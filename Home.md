@@ -1,1 +1,1 @@
-Welcome to the resume-search wiki! Here I am keeping track of what I accomplish during each sprint.
+Welcome to the resume-search wiki! This is where I am keeping track of what I accomplish during each sprint.
