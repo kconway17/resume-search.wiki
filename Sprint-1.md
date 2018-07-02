@@ -2,7 +2,7 @@
 
 ### 5/21: 
 * Met with James and Omar to discuss details of project
-* Decided to do weekly sprints. Planned out first sprint: focus on setting up the database in our hosting environment and analyzing resources.
+* Decided to try to do weekly sprints. Planned out first sprint: focus on setting up the database in our hosting environment and analyzing resources.
 
 * Sprint 1- User Stories:
 •	Secure hosting platform 
