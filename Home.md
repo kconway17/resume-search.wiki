@@ -34,7 +34,11 @@
 * Inputted 3 resumes into RethinkDB and MongoDB
 * Figured out how to do basic searches through the data on RethinkDB:
    Search row of table: r.table("tableName").getAll("content", {index: "categoryName"})
-* Researched Rethink vs. Mongo vs. Postgres
+* Researched Rethink vs. Mongo vs. Postgres:
+    * RethinkDB: more succinct query language, operations and developer oriented, pattern matching and admin interface       may be better than Mongo, object notation: JSON, polling not required, growing ecosystem 
+    * MongoDB: complex query language, standard pattern matching, minimal admin interference, object notation: BSON (extentsion of JSON), polling required, inserts may be faster than Rethink, ecosystem: largest user groups, developer oriented, more of a resource hog
+    * PostgresDB: open-source relational database, good fit when data is highly structured and unlikely to change, not natural to work with JSON data, does not offer any native mechanisms to scale the database beyond a single server, SQL for database access
+* Decided to go with RethinkDB because the data explorer is very user friendly and easy to use, and it is less of a resource hog (since this project will not be using an enormous amount of data)
 
 ### 5/23: 
 * Learned more about the data explorer in RethinkDB to input and pull data
@@ -64,9 +68,9 @@ Questions:
 3. How will the remaining resumes be inputted?
 
 ### 5/24
-* Downloaded node.js
+* Downloaded node.js/express.js
 * Read about node.js and followed some tutorials
-* Researched how to create a node js file that, when called, will retrieve all the resume records from the database, and return them to a caller on a web page.
+* Researched how to create a node.js file that, when called, will retrieve all the resume records from the database, and return them to a caller on a web page.
 
 Still need to:
 * Get node to display and follow link 
@@ -76,7 +80,7 @@ Still need to:
 * Met with Omar to draw out a visual of project
 * Tried to figure out user interface to enter resume data into database: form or wizard? (probably form)
 * Met with Julie to talk about if we could use SharePoint where the resumes are already stored- decided to look into this
-* Researched more how to query from database regardless of caps/no caps
+* Figured out how to query from database regardless of caps/no caps
 
 ## Sprint 2: 5/29-6/1
 ### 5/29
@@ -86,18 +90,19 @@ Still need to:
 
 ### 5/30
 * Continued working on html and css for data input interface
-* Researched how to make "add another" button work
+* Figured out to make "add another" button work: when clicked, another field is added so user can insert more data
 
 ## Sprint 3: 6/4-6/8
 ### 6/4
-* Installed Express.js on desktop
 * Did a Hello World example with Express.js and Node.js
 * Learned about Express web framework
 * Ran through a weather-app example: https://codeburst.io/build-a-weather-website-in-30-minutes-with-node-js-express-openweather-a317f904897b
 
 ### 6/5
-* Finished weather-app example using Express.js and Node.js
-* Met with Omar to discuss next sprint: Sprint 3- Connecting RethinkDB, Node.js, and Express.js:
+* Finished weather-app example using Express.js and Node.js (there were a lot of bugs but we got it running)
+* Met with Omar to discuss next sprint: 
+
+## Sprint 3- Connecting RethinkDB, Node.js, and Express.js:
    1. Figure out how to capture data from form and send to the server (Node.js)
    2. Figure out how to get data from the server (Node.js) to the database (RethinkDB)
 * Definition of done: have code written that captures data from form and sends to server, have code written that captures data from server and inserts it into database
@@ -106,7 +111,6 @@ Still need to:
 * Talked on the phone with Omar's friend in the Air Force who is working on a similar project- discussed how I can use Node.js, React, and Redux, also looked at the github account and code for that project: https://github.com/demonintherough/talent-id
 * Researched React and Redux 
 * Decided to use 3REE Stack: http://blog.workshape.io/the-3ree-stack-react-redux-rethinkdb-express-js/
-* Worked through tutorials of RethinkDB and Node.js: https://www.sitepoint.com/how-to-use-rethinkdb-with-node-js-applications/, https://codeforgeek.com/2016/03/building-real-time-polling-app-rethinkdb-nodejs/
 
 ### 6/7
 * Installed React and Redux
@@ -114,9 +118,9 @@ Still need to:
 * Looked at https://github.com/demonintherough/talent-id to try to understand it
 
 ### 6/8
-* Completed a tutorial that combines Node and RethinkDB
+* Completed tutorial that combines Node and RethinkDB: https://codeforgeek.com/2016/03/building-real-time-polling-app-rethinkdb-nodejs/, https://www.sitepoint.com/how-to-use-rethinkdb-with-node-js-applications/
 * Used node and express to put my HTML form on the local host
-* Installed NetBeans
+* Installed NetBeans IDE
 * Set up my project in NetBeans
 
 ### 6/11
@@ -125,39 +129,44 @@ Still need to:
 
 ### 6/12
 * Figured out how to put project files on GitHub 
-* Figured out how to push edited files to GitHub
+* Figured out how to commit and push edited files to update my GitHub account
 * Worked on getting my project in NetBeans running in localhost3000
-* Downloaded https://github.com/demonintherough/talent-id project to my desktop and got it running in my browser
+* Downloaded https://github.com/demonintherough/talent-id project to my desktop and got it running in my browser 
 
 ### 6/13
-* Fixed errors in form.html
-* Made external style sheet for form.html
-* Thought of questions to ask Omar's friend in air force
+* Fixed some errors in addResume.html
+* Made external style sheet for addResume.html instead of keeping the embedded style sheet
+* Wrote down some questions to ask Omar's friend in air force tomorrow
 
 ### 6/14
-* Met with Omar's friend in air force: asked questions about node/express/react/redux, went through his code and he explained it to me, discussed what I can do next on my project
-* Looked at tutorials and used them to help me with my current code
+* Met with Omar's friend in air force: asked questions about databases/node/express/react/redux, went through his code and he explained it to me, discussed what I can do next on my project
+* Used app.js code from this example project to help me write app.js for my own project: https://github.com/rethinkdb/rethinkdb-example-nodejs/tree/master/todo-angular-express-promise
 
 ### 6/15
-* Organized folder structure of project
+* Organized folder structure of project in a way that makes sense to me 
 * Wrote code in app.js to fit my project
 
 ### 6/18
 * Fixed project and folder structure so that it would run and display HTML form in browser (using Express)
+  --> App.js had to be stored in the main folder for the app to run -- why? (look into this later)
 * Began writing the code for submit button: when it is clicked, data is inputted into the database
         *Still need to: get submit button working, get clear button working, get all resumes inputted into database, make front end of project where resumes can be searched*
 
 ### 6/19
 * Worked on javascript code to get submit button working
+* Got reset button working
 
 ### 6/20
 * Worked on javascript code to get submit button working 
+* Fixed HTML/CSS code for addResume.html 
 
 ### 6/21
-* Worked on javascript code to get submit button working
+* Worked on javascript code to get submit button working: found out how to make it work so that when information is put into addResume.html and submit is pressed, information is then stored in the database "resumes" in the table "resume"
+* Still need to: figure out how to put the information stored in the correct fields (the information is still not being stored correctly)
 
 ### 6/22
-* Finished writing code that got data from input page to submit into rethink
+* Finished writing code that got data from input page to submit into rethink: fixed the problem from yesterday, all of the information goes into the correct fields
+* Still need to: figure out how to create a field in database for "add another" sections of resume input form 
 
 ### 6/26
 * Met with Omar and new intern; gave him an overview of my project and he gave me an overview of his
@@ -168,9 +177,9 @@ Still need to:
 * Put app files in linux box
 * Ran Rethinkdb through linux
 * Ran app through linux
-* Worked on improving design on input resume page
 
 ### 6/28
+* Worked on improving design on input resume page
 * Started figuring out how to write code to query through database of resumes
 
 ### 6/30
@@ -179,7 +188,11 @@ Still need to:
    --> Searches: role, highest clearance level, skills/keywords (combine skills and keywords?)
    --> Once search is made and results are displayed, the employees' names link to their resume somehow
    --> Later: figure out how to link to resume and then print/email/convert to PDF
-* Sprint 3: Definition of done- search goes through to database, queries, and displays results 
+## Sprint 4: Definition of done- search goes through to database, queries, and displays results 
+
+### 7/2
+* Researched how to display the searched information on the page: https://stackoverflow.com/questions/9922101/get-json-data-from-external-url-and-display-it-in-a-div-as-plain-text, https://www.quora.com/How-do-I-display-API-results-in-a-webpage
+* Continued working on writing the code in resume_db.js to connect search page to the database
 
 
  
