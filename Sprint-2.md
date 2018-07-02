@@ -1,4 +1,4 @@
-## Sprint 2: design a template of the data input interface, 5/29-6/1
+## Sprint 2: design a template of the data input interface, 5/29-5/30
 ### 5/29
 * Discussed Sprint 2: to design a template of the data input interface so that the resumes do not need to all be manually typed in 
 * Definition of done: template is designed and looks just like resume template, fields are correct and cover all information needed
