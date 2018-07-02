@@ -81,6 +81,7 @@ Still need to:
 * Tried to figure out user interface to enter resume data into database: form or wizard? (probably form)
 * Met with Julie to talk about if we could use SharePoint where the resumes are already stored- decided to look into this
 * Figured out how to query from database regardless of caps/no caps
+* SO: Sprint 1 is complete because the database is installed, the data is in the database, I figured out how to query data in database, the hosting platform is on the local machine (for now), resumes are inputted, and I analyzed my resources.
 
 ## Sprint 2: design a template of the data input interface, 5/29-6/1
 ### 5/29
@@ -91,6 +92,7 @@ Still need to:
 ### 5/30
 * Continued working on html and css for data input interface
 * Figured out to make "add another" button work: when clicked, another field is added so user can insert more data
+* SO: Sprint 2 is complete because the template is designed and looks just like the template that already exists for PCI resumes; may need to come back and edit the fields but for now they are correct and cover the information needed
 
 ## Sprint 3: connecting RethinkDB with Node.js/Express.js
 ### 6/4
@@ -187,6 +189,9 @@ Still need to:
    --> Searches: role, highest clearance level, skills/keywords (combine skills and keywords?)
    --> Once search is made and results are displayed, the employees' names link to their resume somehow
    --> Later: figure out how to link to resume and then print/email/convert to PDF
+* SO: Sprint 3 is complete because:
+1. When the app is run, it captures data from the form and sends it to the server (this can be seen in the command prompt)
+2. When the app is run, the data from the server is stored in the database resumes in the table resume (this can be seen in Rethink's data explorer by using the command r.db("resumes").table("resume") )
 
 ## Sprint 4: create page to search and get it to connect to database and query search criteria
 * Definition of done: search goes through to database, queries, and displays results on the webpage 
