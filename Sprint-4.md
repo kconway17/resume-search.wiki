@@ -1,4 +1,4 @@
-## Sprint 4: create page to search and get it to connect to database and query search criteria, 6/26- 
+## Sprint 4: create page to search and get it to connect to database and query search criteria, 6/26-?
 * Definition of done: search goes through to database, queries, and displays results on the webpage 
 * In order to complete this, I need to:
     1. Add to searchPage.html to post
