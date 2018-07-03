@@ -31,4 +31,9 @@
 * Continued working on writing the code in resume_db.js to connect search page to the database
 
 ### 7/3
-* 
+* Tried to figure out why NetBeans won't let me push my code to GitHub
+* Installed free version of IntelliJ on my desktop
+* Made it so that when work role, clearance, and skill are searched, the names of employees with matches are displayed
+* Still need to: 
+    1. Make it so that when only one category is searched, results are still found (so some search boxes can be left blank)
+    2. Fix search page display
