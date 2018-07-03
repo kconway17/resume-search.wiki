@@ -81,3 +81,4 @@ Still need to:
 * Met with Julie to talk about if we could use SharePoint where the resumes are already stored- decided to look into this
 * Figured out how to query from database regardless of caps/no caps
 * SO: Sprint 1 is complete because the database is installed, the data is in the database, I figured out how to query data in database, the hosting platform is on the local machine (for now), resumes are inputted, and I analyzed my resources.
+
