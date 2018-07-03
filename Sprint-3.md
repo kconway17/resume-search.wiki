@@ -67,11 +67,11 @@
 
 ### 6/21
 * Worked on javascript code to get submit button working: found out how to make it work so that when information is put into addResume.html and submit is pressed, information is then stored in the database "resumes" in the table "resume"
-* Still need to: figure out how to put the information stored in the correct fields (the information is still not being stored correctly)
+        *Still need to: figure out how to put the information stored in the correct fields (the information is still not being stored correctly)*
 
 ### 6/22
 * Finished writing code that got data from input page to submit into rethink: fixed the problem from yesterday, all of the information goes into the correct fields
-* Still need to: figure out how to create a field in database for "add another" sections of resume input form 
+        *Still need to: figure out how to create a field in database for "add another" sections of resume input form* 
 
 * SO: Sprint 3 is complete because:
 1. When the app is run, it captures data from the form and sends it to the server (this can be seen in the command prompt)
