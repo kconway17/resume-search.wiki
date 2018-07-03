@@ -5,19 +5,19 @@
 * Decided to try to do weekly sprints. Planned out first sprint: focus on setting up the database in our hosting environment and analyzing resources.
 
 * Sprint 1- User Stories:
-•	Secure hosting platform 
-•	Install Mongo 
-•	Install Rethink 
-•	Input 10 resumes 
-•	Analyze resource need 
+    * Secure hosting platform 
+    * Install Mongo 
+    * Install Rethink 
+    * Input 10 resumes 
+    * Analyze resource need 
 * Definition of Done: 
-•	Database is installed
-•	Data is in database
-•	Show database works
-•	Data query is OK
-•	Hosting platform secured
-•	10 resumes inputted and validated 
-•	Resources analyzed
+    * Database is installed
+    * Data is in database
+    * Show database works
+    * Data query is OK
+    * Hosting platform secured
+    * 10 resumes inputted and validated 
+    * Resources analyzed
 
 * Installed RethinkDB on desktop
 * Learned queries to use in RethinkDB:
