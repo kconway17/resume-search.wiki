@@ -29,3 +29,6 @@
 ### 7/2
 * Researched how to display the searched information on the page: https://stackoverflow.com/questions/9922101/get-json-data-from-external-url-and-display-it-in-a-div-as-plain-text, https://www.quora.com/How-do-I-display-API-results-in-a-webpage
 * Continued working on writing the code in resume_db.js to connect search page to the database
+
+### 7/3
+* 
