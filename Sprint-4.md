@@ -37,3 +37,8 @@
 * Still need to: 
     1. Make it so that when only one category is searched, results are still found (so some search boxes can be left blank)
     2. Fix search page display
+
+### 7/4
+* Made it so when only one category is searched or when a search field is left blank, results are still found
+* Loaded updated code onto Linux box
+* Worked on still searching for a criteria regardless of caps/no caps
