@@ -50,3 +50,14 @@
 1. The app takes information from the input resume page and submits it into the database in categories
 2. The app takes information from the search page and queries the database to match it, and then returns names of employees who meet the criteria searched
 * This proves that my app works
+
+## I still have some things that I can fix, such as:
+* Fix add another buttons (there is a bug where it won't let the user add more than one additional field)
+* Figure out how to manage current resumes
+* Be able to query more than just skill, work role, and clearance level
+* Fix CSS styles on both pages
+* Make it into a mobile app
+* Instead of simply returning an array of names, return a list of names that link to the resume of each employee 
+* Allow resumes to be printed/emailed
+* Add all of the work roles that can be held at PCI
+* Re-look at why app.js has to be in the main project folder for it to run
