@@ -45,3 +45,8 @@
 
 ### 7/5
 * Figured out how to query rethink so that it is case insensitive (put .filter("(?i)item") in resume_db.js)
+
+## Now I have my minimum viable project:
+1. The app takes information from the input resume page and submits it into the database in categories
+2. The app takes information from the search page and queries the database to match it, and then returns names of employees who meet the criteria searched
+* This proves that my app works
