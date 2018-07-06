@@ -42,3 +42,6 @@
 * Made it so when only one category is searched or when a search field is left blank, results are still found
 * Loaded updated code onto Linux box
 * Worked on still searching for a criteria regardless of caps/no caps
+
+### 7/5
+* Figured out how to query rethink so that it is case insensitive (put .filter("(?i)item") in resume_db.js)
