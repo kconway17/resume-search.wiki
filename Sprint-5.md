@@ -1,4 +1,4 @@
-## Sprint 5: get app to display a list of search results
+## Sprint 5: get app to display a list of search results, 7/23-
 
 ### 7/23:
 * Researched how to make a website mobile friendly
