@@ -19,3 +19,5 @@ res.write("<table border = '1'>");
 res.write("</'table'>");
 * https://stackoverflow.com/questions/14643617/create-table-using-javascript
 * https://stackoverflow.com/questions/16671884/asp-net-jquery-build-table-using-response-write
+* Fixed some small errors with linking html pages together in app.js
+* Went back to fixing the add another buttons (when the button is pressed once, it works, but when I try to add more than 1 row it does not work) 
