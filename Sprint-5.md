@@ -11,7 +11,7 @@
 * Figured out how to display search results in table instead of array by adding the following code to app.js:
 res.write("<table border = '1'>");
 	for(var i=0; i<result.length; i++){
-		res.write("<TR><TD>");
+		res.write("<'TR'><TD>");
 		var n = result[i]['user_name'];
 		res.write(n.toString());
 		res.write("</TD></TR>");
