@@ -9,7 +9,7 @@
 
 ### 7/25:
 * Figured out how to display search results in table instead of array by adding the following code to app.js (lines 127-134):
-res.write("<table border = '1'>");
+res.write("<'table border = '1''>");
 	for(var i=0; i<result.length; i++){
 		res.write("<'TR'><'TD'>");
 		var n = result[i]['user_name'];
