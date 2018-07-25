@@ -16,6 +16,7 @@ res.write("<table border = '1'>");
 		res.write(n.toString());
 		res.write("</'TD'></'TR'>");
 	}
+(lines 127-134 in code)
 res.write("</'table'>");
 * https://stackoverflow.com/questions/14643617/create-table-using-javascript
 * https://stackoverflow.com/questions/16671884/asp-net-jquery-build-table-using-response-write
