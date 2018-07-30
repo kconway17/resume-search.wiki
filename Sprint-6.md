@@ -7,3 +7,6 @@
 * Put my project in eclipse 
 * Had Fernando explain how he got the app to display the resumes on the webpage and added that code to my project
 * Fixed a few bugs in the app- add resume buttons are now fixed
+
+### 7/30:
+* Continued working on info.ejs to display info from database on the template after employee is searched
