@@ -10,3 +10,4 @@
 
 ### 7/30:
 * Continued working on info.ejs to display info from database on the template after employee is searched
+* Fixed some bugs in app.js and addResume.html
