@@ -11,3 +11,6 @@
 ### 7/30:
 * Continued working on info.ejs to display info from database on the template after employee is searched
 * Fixed some bugs in app.js and addResume.html
+
+### 7/31:
+* Continued working on info.ejs to display info on template- researched how to autosize text areas on template to fit the amount of text in the database
