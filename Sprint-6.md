@@ -14,3 +14,7 @@
 
 ### 7/31:
 * Continued working on info.ejs to display info on template- researched how to autosize text areas on template to fit the amount of text in the database
+* Errors to fix in the next few days:
+1. All names in search results link to only one of the resumes- fix this so that the name matches the resume
+2. Make sure that added certifications/training/work roles store in database
+3. Make data display nicely in table
