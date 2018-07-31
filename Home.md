@@ -1,4 +1,4 @@
-# Team Builder App Project Progress
+# Team Builder App Project
 
 This is where I am keeping track of what I accomplish during each sprint.
 
