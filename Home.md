@@ -2,7 +2,7 @@
 
 This is where I am keeping track of what I accomplish during each sprint.
 
-> Project overview: The goal for the finished project is a website and mobile app that:
+> Project overview: The goal for the finished project is a website/mobile app that:
 > * Inputs, edits, and stores all PCI employee resumes  
 > * Searches through the resumes for a specific criteria 
 > * Returns a list of names of employees who meet the criteria searched
