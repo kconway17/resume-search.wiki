@@ -18,3 +18,6 @@
 1. All names in search results link to only one of the resumes- fix this so that the name matches the resume
 2. Make sure that added certifications/training/work roles store in database
 3. Make data display nicely in table
+
+### 8/1:
+* Found that the problem with my project was that "item" in resume_db.js is defined as a string even though it is a JSON object: so, I worked on fixing this so that the searches would be case insensitive
