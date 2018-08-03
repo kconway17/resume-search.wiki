@@ -1,4 +1,4 @@
-## Sprint 7: fix bugs and work on improving app style and functions
+## Sprint 7: fix bugs and work on improving app style and functions, 8/2-
 
 ### 8/2:
 * Wrote code that saves more than one work roles/certifications/training in the database
