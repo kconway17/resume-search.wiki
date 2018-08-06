@@ -5,4 +5,7 @@
 
 ### 8/3:
 * Met with leadership team and supervisors to present my project and discuss what I have learned during this internship
-* 
+* Fixed some bugs in my code
+
+### 8/4:
+* Worked on style of project
