@@ -7,5 +7,14 @@
 * Met with leadership team and supervisors to present my project and discuss what I have learned during this internship
 * Fixed some bugs in my code
 
-### 8/4:
-* Worked on style of project
+### 8/6:
+* Worked on style of project/ fixing bugs
+
+### 8/7:
+* Worked on style of project/ fixing bugs
+
+### 8/8:
+* Worked on style of project/ fixing bugs
+
+
+
