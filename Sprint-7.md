@@ -16,5 +16,21 @@
 ### 8/8:
 * Worked on style of project/ fixing bugs
 
+### 8/9:
+* Changed style of project using a bootstrap template
+* With Fernando's help, figured out how to turn search results into PDF and email out
+
+### 8/10:
+* Continued changing style of project using bootstrap template
+
+### 8/13:
+* Continued changing style 
+
+### 8/14:
+* Continued changing style
+
+### 8/15:
+* Continued changing style
+
 
 
